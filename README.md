@@ -1,4 +1,4 @@
-# 🌤️ Sonderly — An AI Thinking Companion
+# 🌤️ Sonderly ; An AI Thinking Companion
 
 > *sonder (n.) — the realization that each passer-by has a life as vivid and complex as your own.*
 > 
