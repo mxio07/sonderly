@@ -138,8 +138,8 @@ Development was governed by custom security directives (an evolving "constitutio
 | --- | --- |
 | Frontend | React, TypeScript |
 | Backend | Node.js / Express (single Cloud Run service) |
-| AI — generation | Gemini API (`gemini-3.6-flash`) |
-| AI — embeddings | Gemini embeddings (`gemini-embedding-2-preview`) with a resilient fallback ladder |
+| AI generation | Gemini API (`gemini-3.6-flash`) |
+| AI embeddings | Gemini embeddings (`gemini-embedding-2-preview`) with a resilient fallback ladder |
 | Authentication | Firebase Authentication (Google Sign-In) |
 | Database | Cloud Firestore (user-isolated) |
 | External API | Google Books API |
